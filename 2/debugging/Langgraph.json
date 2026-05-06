@@ -1,0 +1,7 @@
+{
+    "dependencies":["."],
+    "graphs":{
+        "openai_agent":"./agent.py:agent"
+    },
+    "env": "C:/Users/ASUS/Desktop/LangGraph/.env"
+}
